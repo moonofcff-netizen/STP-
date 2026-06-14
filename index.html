@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>អនុវិទ្យាល័យ សន្តិភាព</title>
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* កំណត់ផ្ទៃខាងក្រោយឱ្យពេញអេក្រង់ទូរសព្ទ */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    
+    body {
+      font-family: 'Kantumruy Pro', sans-serif;
+      background: linear-gradient(135deg, #1f4037 0%, #99f2c8 100%);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    /* ឈ្មោះវេបសាយខាងលើបង្អស់ */
+    .web-branding {
+      margin-bottom: 25px;
+      color: white;
+      font-weight: bold;
+      letter-spacing: 1px;
+      font-size: 18px; /* បង្កើនទំហំអក្សរ */
+      border: 2px solid rgba(255, 255, 255, 0.6);
+      padding: 10px 30px;
+      border-radius: 50px;
+      background: rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(5px);
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    /* ប្រអប់ Card ធំជាងមុន និងស្អាតជាងមុន */
+    .profile-card {
+      background-color: white;
+      border-radius: 30px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+      max-width: 450px; /* ពង្រីកទំហំទទឹងឱ្យធំ */
+      width: 100%;
+      position: relative;
+      overflow: hidden;
+      text-align: center;
+    }
+
+    /* ផ្ទាំង Banner ខាងលើ Card */
+    .header-banner {
+      background: linear-gradient(45deg, #11998e, #38ef7d);
+      height: 140px; /* ពង្រីកកម្ពស់ */
+      width: 100%;
+    }
+
+    /* រង្វង់មូលអក្សរ "អនុ.សន្តិភាព" (ធំច្បាស់ល្អ) */
+    .profile-text-container {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      border: 6px solid white;
+      position: absolute;
+      top: 65px; /* រុញមកចំកណ្តាលស្អាត */
+      left: 50%;
+      transform: translateX(-50%);
+      background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    .profile-text-container span {
+      color: white;
+      font-size: 18px; /* អក្សរធំល្មមស្តង់ដារ */
+      font-weight: bold;
+      white-space: nowrap;
+    }
+
+    /* ផ្នែកមាតិកាអក្សរខាងក្នុង */
+    .content-body {
+      padding: 90px 30px 45px; /* បន្ថែមគម្លាតPadding */
+    }
+
+    h1 {
+      font-size: 28px; /* ពង្រីកឈ្មោះសាលាឱ្យធំចំកណ្តាល */
+      margin-bottom: 15px;
+      color: #2c3e50;
+      font-weight: 700;
+    }
+
+    p {
+      font-size: 16px; /* ពង្រីកអក្សរពិពណ៌នា */
+      color: #5d6d7e;
+      margin-bottom: 35px;
+      line-height: 1.7;
+    }
+
+    /* ផ្នែកប៊ូតុងទំនាក់ទំនង */
+    .button-group {
+      display: flex;
+      flex-direction: column;
+      gap: 16px; /* បង្កើនគម្លាតរវាងប៊ូតុង */
+    }
+
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      color: white;
+      padding: 18px; /* ពង្រីកប៊ូតុងឱ្យធំងាយស្រួលចុចលើទូរសព្ទ */
+      border-radius: 16px;
+      font-weight: bold;
+      font-size: 18px; /* ពង្រីកអក្សរលើប៊ូតុង */
+      transition: all 0.3s ease;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .btn i {
+      margin-right: 12px;
+      font-size: 22px; /* ពង្រីករូប Icon ឱ្យធំច្បាស់ */
+    }
+
+    .btn-facebook {
+      background-color: #1877f2;
+    }
+
+    .btn-facebook:hover {
+      background-color: #145dbd;
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(24, 119, 242, 0.4);
+    }
+
+    .btn-telegram {
+      background-color: #0088cc;
+    }
+
+    .btn-telegram:hover {
+      background-color: #006699;
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(0, 136, 204, 0.4);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="web-branding">
+    <span>អនុវិទ្យាល័យ សន្តិភាព</span>
+  </div>
+
+  <div class="profile-card">
+    <div class="header-banner"></div>
+    
+    <div class="profile-text-container">
+      <span>អនុ.សន្តិភាព</span>
+    </div>
+
+    <div class="content-body">
+      <h1>អនុវិទ្យាល័យ សន្តិភាព</h1>
+      <p>សូមស្វាគមន៍មកកាន់ទំព័រទំនាក់ទំនងផ្លូវការ។ អ្នកអាចចូលទៅកាន់បណ្តាញសង្គមរបស់យើងតាមរយៈប៊ូតុងខាងក្រោម៖</p>
+      
+      <div class="button-group">
+        <a href="https://www.facebook.com/share/1LsCbEr1bu/?mibextid=wwXIfr" target="_blank" class="btn btn-facebook">
+          <i class="fab fa-facebook-f"></i>
+          Facebook Page
+        </a>
+
+        <a href="https://t.me/Ratana01" target="_blank" class="btn btn-telegram">
+          <i class="fab fa-telegram-plane"></i>
+          Telegram (@Ratana01)
+        </a>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
